@@ -1,0 +1,49 @@
+Metric,Statistic,Value,Unit
+Sale price,Count,30.0,USD
+Sale price,Mean,2654738.9,USD
+Sale price,Median,2777500.0,USD
+Sale price,Minimum,1100000.0,USD
+Sale price,25th percentile,1956250.0,USD
+Sale price,75th percentile,3225000.0,USD
+Sale price,Maximum,4800000.0,USD
+Sale price,Range,3700000.0,USD
+Sale price,IQR,1268750.0,USD
+Sale price,Std. deviation,889148.7887182093,USD
+Sale price,Variance,790585568479.0587,USD
+Sale price,Coefficient of variation,33.49289034481731,%
+Living area,Count,30.0,SF
+Living area,Mean,4556.666666666667,SF
+Living area,Median,4320.0,SF
+Living area,Minimum,4000.0,SF
+Living area,25th percentile,4114.5,SF
+Living area,75th percentile,4781.25,SF
+Living area,Maximum,7004.0,SF
+Living area,Range,3004.0,SF
+Living area,IQR,666.75,SF
+Living area,Std. deviation,660.2400469073576,SF
+Living area,Variance,435916.91954022984,SF
+Living area,Coefficient of variation,14.489540166218529,%
+Achieved $/SF,Count,30.0,USD/SF
+Achieved $/SF,Mean,593.9609068551629,USD/SF
+Achieved $/SF,Median,583.1261924454031,USD/SF
+Achieved $/SF,Minimum,226.1978202755501,USD/SF
+Achieved $/SF,25th percentile,434.278293300182,USD/SF
+Achieved $/SF,75th percentile,721.1483928147838,USD/SF
+Achieved $/SF,Maximum,1000.0,USD/SF
+Achieved $/SF,Range,773.8021797244498,USD/SF
+Achieved $/SF,IQR,286.87009951460186,USD/SF
+Achieved $/SF,Std. deviation,216.69269813195328,USD/SF
+Achieved $/SF,Variance,46955.72542370582,USD/SF
+Achieved $/SF,Coefficient of variation,36.48265325731172,%
+County land value,Count,30.0,USD
+County land value,Mean,441612.5,USD
+County land value,Median,440098.0,USD
+County land value,Minimum,72345.0,USD
+County land value,25th percentile,350500.0,USD
+County land value,75th percentile,530332.0,USD
+County land value,Maximum,1020419.0,USD
+County land value,Range,948074.0,USD
+County land value,IQR,179832.0,USD
+County land value,Std. deviation,187597.63489056702,USD
+County land value,Variance,35192872616.534485,USD
+County land value,Coefficient of variation,42.48014603086801,%

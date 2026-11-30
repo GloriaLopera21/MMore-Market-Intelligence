@@ -1,0 +1,19 @@
+﻿source_file,category,role,source_location,notes
+30 auditted house!!!.xlsx,SOURCE,30 audited transactions and sale/list/property fields,4000+ SQFT ? 30,Primary transaction source.
+30_audited_homes_coordinates.csv,SOURCE,"Home coordinates, Zillow URLs, distances and caveat",CSV columns,Approximate screening coordinates.
+6_development_parcels_coordinates.csv,SOURCE,"Six site IDs, names, addresses, approximate coordinates",CSV rows,Approximate screening points.
+MMore_34120_36_Point_Google_Earth.kml,SOURCE,36 point map payload,Placemarks,Coordinate cross-check.
+DATA COLLECTION.xlsx,PROPOSED,Project models and preliminary areas,M&MORE PROPOSED PROPERTIES!,Conflicts with plans.
+FINAL MARKET FINDINGS.docx,SOURCE / DERIVED / PROPOSED,"Narrative market, cluster/proximity and proposed product findings",Sections 1?8,Some narrative metrics conflict with detailed calculation files.
+30_home_complete_mathematical_analysis.xlsx,DERIVED,"Statistics, annual metrics, regressions, outliers, repeat sales, clusters",Named analysis sheets,Analytical cross-check; annual metrics recalculated.
+30_home_complete_mathematical_market_report.pdf,DERIVED,Mathematical analysis narrative/graphs,17 pages,Workbook report.
+30_home_2022_2026_every_metric_comparison.xlsx,DERIVED,"Annual comparison, changes and indexed values",Named sheets,Cross-check.
+01_complete_2022_2026_comparison.csv; 02_2022_to_2026_change.csv; 03_2022_indexed_comparison_2022_equals_100.csv,DERIVED,Comparison exports,CSV headers,Cross-check.
+30_home_sale_wave_chronological_data.csv; sale-wave XLSX/PDF/PNG,DERIVED,Chronology and visualization,Files,Repeat transactions retained.
+30_home_2022_2026_all_parameters.xlsx/.pdf,DERIVED,Parameter graph pack,Workbook/report,Supplemental analysis.
+L1 - 2ND ST NE TR48 - BLUEBERRY - SET DE PLANOS R01.pdf,SOURCE / PROPOSED,Blueberry architectural/site plan,"Cover, area summary, CS-1/SP-1","4,227 living; 5,665 under roof."
+L2 - 22ND AVE NW - MANGROVE - SET DE PLANOS R02.pdf,SOURCE / PROPOSED,Mangrove architectural/site plan,Cover and area summary,"4,331 living; 5,813 under roof."
+L5 - 20TH AVE NE TR114 - CYPRESS - SET DE PLANOS R02.3.pdf,SOURCE / PROPOSED,Cypress architectural/site plan,Cover and area summary,"6,008 living; 8,173 floor excl balcony/terrace; under-roof not confirmed."
+PROPUESTA ECONÓMICA 11-10-2026-ENG.xlsx,PROPOSED / ASSUMPTION / MODELLED,"Budget, land, exit PSF, projected sales and return inputs",Blueberry/Mangrove/Cypress tabs,"Proposal assumptions, not confirmed facts."
+Three WhatsApp Image JPEGs,SOURCE / UNREVIEWED,Supporting images,Image files,Not reconciled to structured records.
+Proximity screening map PNG,SOURCE / APPROXIMATE,Map image,Image,Not a survey/boundary map.
