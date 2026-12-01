@@ -540,11 +540,6 @@ document.getElementById("search").addEventListener("input",renderHomes);document
 
 
 
-renderHomes();renderHousingModels();renderLandPortfolio();
-initializeMarketTable();updateMarketSummary();renderMarketTable();drawMarketSurface();
-
-
-
 const LAND_PORTFOLIO=[
  {n:1,pid:"37448640008",address:"16TH ST NE, Naples, FL 34120",acres:2.34,legal:"GOLDEN GATE EST UNIT 17 N 150FT OF TR 124",homes:1,role:"Future model",status:"Future Investment Opportunity",lat:26.25958,lon:-81.56088},
  {n:2,pid:"37749080008",address:"20TH AVE NE, Naples, FL 34120",acres:2.73,legal:"GOLDEN GATE EST UNIT 23 W 180 FT OF TR 114",homes:1,role:"Cypress — example",status:"Selected / Housing Model Linked",lat:26.26550,lon:-81.59830},
@@ -581,5 +576,11 @@ function renderLandPortfolio(){
   return '<article class="land-record '+(model?"model-linked":"")+'" id="land-'+x.n+'"><div class="land-record-head"><div><div class="model-kicker">Land record '+x.n+' · PID '+escHTML(x.pid)+'</div><h3>'+escHTML(x.address)+'</h3><p>'+escHTML(x.role)+'</p></div>'+badge+'</div><div class="land-facts"><div class="land-fact"><span>Acres</span><b>'+x.acres.toFixed(2)+'</b></div><div class="land-fact"><span>Homes on PID</span><b>'+x.homes+'</b></div><div class="land-fact"><span>Latitude</span><b>'+x.lat.toFixed(5)+'</b></div><div class="land-fact"><span>Longitude</span><b>'+x.lon.toFixed(5)+'</b></div></div><div class="land-legal"><span>Legal description</span><b>'+escHTML(x.legal)+'</b></div><div class="land-actions"><a target="_blank" rel="noopener" href="'+mapsUrl(x.lat+","+x.lon)+'">Google Maps</a>'+(model?'<a href="#model-'+x.pid+'">Open '+model+' model</a>':"")+'</div><div class="land-source"><strong>Source:</strong> development_7_homesites_master.csv · record '+x.n+'. This land record is kept separate from housing-model economics.</div></article>';
  }).join("");
 }
+
+
+renderHomes();renderHousingModels();renderLandPortfolio();
+initializeMarketTable();updateMarketSummary();renderMarketTable();drawMarketSurface();
+
+
 
 </script></body></html>
