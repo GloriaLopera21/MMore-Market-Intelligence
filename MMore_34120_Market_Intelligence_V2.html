@@ -52,7 +52,7 @@ a{text-decoration:none;color:inherit}.nav{position:sticky;top:0;z-index:1000;bac
 .navin{max-width:1500px;margin:auto;height:82px;padding:0 42px;display:flex;align-items:center;justify-content:space-between}
 
 
-.brand{display:flex;align-items:center;gap:13px}.mark{width:45px;height:45px;border-radius:50%;border:2px solid var(--green);position:relative}.mark:before{content:"M";position:absolute;inset:0;display:grid;place-items:center;font-family:"Playfair Display";font-size:24px;color:var(--navy)}
+.brand{display:flex;align-items:center;gap:13px}.brand-image{width:250px;height:54px;overflow:hidden}.brand-image img{display:block;width:250px;height:auto;max-height:54px;object-fit:contain;object-position:left center}.brand-image:hover{opacity:.92}.mark{width:45px;height:45px;border-radius:50%;border:2px solid var(--green);position:relative}.mark:before{content:"M";position:absolute;inset:0;display:grid;place-items:center;font-family:"Playfair Display";font-size:24px;color:var(--navy)}
 
 
 .brandname{font-family:"Playfair Display";font-size:28px;color:var(--navy);line-height:1}.brandsub{font-size:8px;letter-spacing:.18em;color:var(--green);font-weight:700;margin-top:4px}
@@ -150,7 +150,7 @@ a{text-decoration:none;color:inherit}.nav{position:sticky;top:0;z-index:1000;bac
 <nav class="nav"><div class="navin">
 
 
-<a class="brand" href="#"><div class="mark"></div><div><div class="brandname">M&amp;More</div><div class="brandsub">INVESTMENTS · BY MATAS &amp; MÁS LLC</div></div></a>
+<a class="brand brand-image" href="#" aria-label="M&amp;More Investments"><img src="REFERENCE%20FILES/FULLLOGOMATASYMAS.jpeg" alt="M&amp;More Investments by Matas &amp; Más LLC"></a>
 
 
 <div class="navlinks"><a href="#story">Market</a><a href="#wave">Sale Wave</a><a href="#map">Map</a><a href="#homes">18 Comps</a><a href="#sites">Development</a></div>
@@ -512,7 +512,7 @@ document.getElementById("radiusControls").addEventListener("click",e=>{const but
 function selectDevelopment(site,marker,fromCard){if(!site)return;selectedSite=site;selectedRadius="all";selectedStatsRadius=3;siteMarkers.forEach(m=>m.getElement()?.classList.toggle("site-marker-selected",m===marker));setLayerFilter("all");setMapDisplayMode("both");if(marketMetric==="off")setMarketMetric("psf");document.querySelectorAll("#radiusControls [data-radius]").forEach(b=>{b.disabled=false;b.classList.toggle("active",b.dataset.radius==="all")});updateRings();applyHomeHighlights();renderAnalysis(site);if(ringLayers[3])map.fitBounds(ringLayers[3].getBounds(),{padding:[55,55],maxZoom:12});else map.setView([site.lat,site.lon],11);if(fromCard)document.getElementById("mapsec").scrollIntoView({behavior:"smooth",block:"start"})}
 document.addEventListener("click",e=>{const button=e.target.closest("[data-analyze-site]");if(!button)return;e.preventDefault();L.DomEvent.stopPropagation(e);const parcel=button.dataset.analyzeSite,site=S.find(s=>s.parcel===parcel),marker=siteMarkers.find(m=>m._siteRecord.parcel===parcel);selectDevelopment(site,marker,true)});
 const PROJECT_PRESENTATIONS={
- "37283520008":{project:"Blueberry",pdf:"BLUEBERRY.pdf",images:[]},
+ "37283520008":{project:"Blueberry",pdf:"BLUEBERRY.pdf",images:["BLUEBERRY_1.jpeg"]},
  "37597480009":{project:"Mangrove",pdf:"MANGROVE.pdf",images:["MANGROVE_1.jpeg"]},
  "37749080008":{project:"Cypress",pdf:"CYPRESS.pdf",images:["CYPRESS_1.jpeg","CYPRESS_4.jpeg","CYPRESS_5.jpeg","CYPRESS_6.jpeg","CYPRESS_7.jpeg","CYPRESS_8.jpeg","CYPRESS_9.jpeg","CYPRESS_11.jpeg"]}
 };
