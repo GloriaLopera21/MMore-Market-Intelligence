@@ -46,10 +46,10 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;font-size:16px}
 
 
-a{text-decoration:none;color:inherit}.nav{position:sticky;top:0;z-index:1000;background:rgba(247,245,239,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+a{text-decoration:none;color:inherit}html{scroll-padding-top:125px}section[id],span[id]{scroll-margin-top:125px}.nav{position:sticky;top:0;z-index:1000;background:rgba(247,245,239,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
 
 
-.navin{max-width:1500px;margin:auto;height:112px;padding:0 42px;display:flex;align-items:center;position:relative}.navin .brand{position:relative;z-index:2}.navlinks{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;gap:25px;align-items:center;white-space:nowrap}.navin .partner-logo{position:absolute;right:42px;top:50%;transform:translateY(-50%);margin-left:0}
+.navin{max-width:1500px;margin:auto;height:112px;padding:0 42px;display:flex;align-items:center;position:relative}.navin .brand{position:relative;z-index:20}.navlinks{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;gap:25px;align-items:center;white-space:nowrap;z-index:30}.navlinks a{position:relative;z-index:31;display:inline-flex;align-items:center;min-height:36px;padding:8px 2px;cursor:pointer;pointer-events:auto}.navin .partner-logo{position:absolute;right:42px;top:50%;transform:translateY(-50%);margin-left:0;z-index:10;pointer-events:none}
 
 
 .brand{display:flex;align-items:center;gap:13px}.brand-image{width:400px;height:86px;overflow:hidden}.brand-image img{display:block;width:400px;height:auto;max-height:86px;object-fit:contain;object-position:left center}.brand-image:hover{opacity:.92}.partner-logo{display:block;width:260px;height:72px;object-fit:contain;object-position:center;margin-left:8px;flex:0 0 auto}.partner-logo:hover{opacity:.92}.mark{width:45px;height:45px;border-radius:50%;border:2px solid var(--green);position:relative}.mark:before{content:"M";position:absolute;inset:0;display:grid;place-items:center;font-family:"Playfair Display";font-size:24px;color:var(--navy)}
