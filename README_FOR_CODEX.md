@@ -1,18 +1,28 @@
 # M&More Naples 34120 Market Intelligence
 
-This package contains the current website prototype and source coordinate files.
+This repository contains the current website prototype and its source/reference data layer.
 
-## Source of truth
-- `30_audited_homes_coordinates.csv` — 30 audited 4,000+ SF transactions with coordinates and Zillow URLs.
-- `6_development_parcels_coordinates.csv` — 6 development parcels with screening coordinates.
-- `MMore_34120_Market_Intelligence_V2.html` — redesigned website prototype.
-- `MMore_34120_36_Point_Google_Earth.kml` — Google Earth-ready KML containing all 36 points.
+## Final market-comparable layer
+- `data/selected_comps_18_master.csv` — final 18 selected completed sales used for the investor-facing comparable analysis.
+- The older 30-property files remain available as source/reference material and should not be treated as the final comparable set.
 
-## Important
-Do not alter source numbers or invent coordinates. The coordinate notes identify the coordinates as approximate screening coordinates, not survey/legal parcel boundaries.
+## Development / geographic layer
+- `data/development_7_homesites_master.csv` — seven planned homesites: three model projects (Cypress, Mangrove, Blueberry) plus four Future Investment Opportunities.
+- `data/geographic_reference_7.csv` — seven geographic/reference properties, including 159 12th Ave NE.
+- `6_development_parcels_coordinates.csv` — original six-parcel source layer.
+- `MMore_34120_36_Point_Google_Earth.kml` — original Google Earth source layer.
+
+## Source-of-truth rules
+- Preserve the selected 18-sale dataset for final market-comparable analysis.
+- Preserve the six original development parcels as the underlying parcel source.
+- Treat the seven homesites as the development portfolio layer.
+- Treat 159 12th Ave NE as an additional geographic reference property, not as a completed comparable sale.
+- Do not invent coordinates or change source numbers without documenting the change.
+- Coordinate points are approximate screening coordinates, not survey/legal parcel boundaries.
+
+## Website
+- `MMore_34120_Market_Intelligence_V2.html` — current website prototype.
+- Preserve the existing design direction while updating the data layer to the final 18-comparable / 7-reference-property structure.
 
 ## Design direction
 M&More Investments: deep teal/navy, tropical green, warm gold, cream, elegant editorial serif display typography with clean sans-serif body text.
-
-## Goal for Codex
-Turn this prototype into a production-quality responsive website. Preserve the audited data. Add robust map interaction, property/development detail panels, fixed 2022-2026 analytics, sale-wave visualization, and a maintainable data layer.
